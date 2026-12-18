@@ -1,4 +1,4 @@
-# Hi, I'm Radwa Sengr 👋
+# Hi, I'm Radwa Sengr 
 
 I'm a frontend developer and Business Information Systems undergraduate at BHI Academy. I enjoy programming, design, and building responsive web interfaces.
 
@@ -7,7 +7,7 @@ I'm a frontend developer and Business Information Systems undergraduate at BHI A
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 **Frontend**  
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
@@ -37,7 +37,7 @@ I'm a frontend developer and Business Information Systems undergraduate at BHI A
 
 ---
 
-## 🚀 Featured Projects
+##  Featured Projects
 
 | Project | Description | Tech Stack | Links |
 | :--- | :--- | :--- | :--- |
