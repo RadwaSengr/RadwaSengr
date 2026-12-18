@@ -49,7 +49,7 @@ I'm a frontend developer and Business Information Systems undergraduate at BHI A
 
 ---
 
-## 📊 GitHub Stats
+##  GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=RadwaSengr&show_icons=true&hide_border=true" alt="RadwaSengr GitHub Stats" />
