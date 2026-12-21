@@ -2,7 +2,7 @@
 
 I'm a frontend developer and Business Information Systems undergraduate at BHI Academy. I enjoy programming, design, and building responsive web interfaces.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-radwa--portfolio--mocha.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://radwa-portfolio-mocha.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-radwa-sengr.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://radwa-sengr.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Radwa_Sengr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radwasengr)
 
 ---
@@ -45,7 +45,7 @@ I'm a frontend developer and Business Information Systems undergraduate at BHI A
 | **SAKINA — Natural Stones** | Bilingual Arabic-English natural-stone storefront with responsive product and shopping interfaces. | React, TypeScript, Vite, Tailwind CSS, Express, tRPC | [Live Demo](https://sakina-naturalstones.vercel.app) · [Source Code](https://github.com/RadwaSengr/SAKINA-NaturalStones) |
 | **TERHAL — Hotel & Tourism System** | Hotel and tourism management system with booking, dashboard, voucher, and admin workflows. | Node.js, Express, SQLite, HTML, CSS, JavaScript | [Live Demo](https://terhal-hotel-and-tourism-system.vercel.app) · [Source Code](https://github.com/RadwaSengr/TERHAL-Hotel-and-Tourism-System) |
 | **Wonder Land Restaurant** | Restaurant website and ordering-interface demo built for an academic software engineering project. | HTML, CSS, JavaScript | [Live Demo](https://wonder-land-restaurant.vercel.app) · [Source Code](https://github.com/RadwaSengr/wonder-land-restaurant) |
-| **My Portfolio** | Personal portfolio featuring my frontend projects, skills, and experience. | React, Vite, Bootstrap, React Router | [Live Demo](https://radwa-portfolio-mocha.vercel.app) · [Source Code](https://github.com/RadwaSengr/radwa-portfolio) |
+| **My Portfolio** | Personal portfolio featuring my frontend projects, skills, and experience. | React, Vite, Bootstrap, React Router | [Live Demo](https://radwa-sengr.vercel.app) · [Source Code](https://github.com/RadwaSengr/radwa-portfolio) |
 
 ---
 
