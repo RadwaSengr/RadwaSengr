@@ -2,8 +2,7 @@
 
 I'm a frontend developer and Business Information Systems undergraduate at BHI Academy. I enjoy programming, design, and building responsive web interfaces.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-radwa-sengr.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://radwa-sengr.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Radwa_Sengr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radwasengr)
+[![Portfolio](https://img.shields.io/badge/Portfolio-radwa--sengr.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white)](https://radwa-sengr.vercel.app)[![LinkedIn](https://img.shields.io/badge/LinkedIn-Radwa_Sengr-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/radwasengr)
 
 ---
 
